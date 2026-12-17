@@ -44,7 +44,8 @@ article small{letter-spacing:.12em;line-height:1.7}article h3{font-size:clamp(27
 .directory a:is(:hover,:focus-visible):before{transform:scaleY(1)}
 .directory a:is(:hover,:focus-visible) :is(.num,.channel){transform:translateX(1.5vw)}
 .directory a:is(:hover,:focus-visible) svg{transform:translate(-1.5vw,-3px) rotate(10deg)}
-.directory a[download]:is(:hover,:focus-visible) svg{transform:translate(-1.5vw,5px)}
+.directory a[download] svg{box-sizing:border-box;width:clamp(42px,4vw,72px);padding:clamp(10px,1vw,18px);border-radius:50%;background:#130b0e;color:var(--p);transition:background .28s,color .28s,transform .28s}
+.directory a[download]:is(:hover,:focus-visible) svg{background:var(--p);color:#130b0e;transform:translate(-1.5vw,3px)}
 .directory a:focus-visible{outline:2px solid #130b0e;outline-offset:3px;z-index:2}
 @media(max-width:760px){
  .directory a{grid-template-columns:10vw 1fr auto;grid-template-rows:auto auto;row-gap:4px;padding:18px 0;font-size:clamp(22px,6.3vw,34px)}
@@ -218,6 +219,7 @@ article small{letter-spacing:.12em;line-height:1.7}article h3{font-size:clamp(27
 <a href="mailto:swapnilnikhij2003@gmail.com"><span aria-hidden="true" class="num">01</span><span class="channel">Email</span><span class="handle">swapnilnikhij2003@gmail.com</span><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 27 27 5M6 5h21v21"/></svg></a>
 <a href="https://www.linkedin.com/in/swapnilnikhij/" target="_blank" rel="noopener"><span aria-hidden="true" class="num">02</span><span class="channel">LinkedIn</span><span class="handle">/in/swapnilnikhij</span><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 27 27 5M6 5h21v21"/></svg></a>
 <a href="https://github.com/Swapnil1933" target="_blank" rel="noopener"><span aria-hidden="true" class="num">03</span><span class="channel">GitHub</span><span class="handle">@Swapnil1933</span><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 27 27 5M6 5h21v21"/></svg></a>
+<a href="Swapnil-Nikhij-CV.pdf" download="Swapnil-Nikhij-CV.pdf"><span aria-hidden="true" class="num">04</span><span class="channel">Download CV</span><span class="handle">PDF · 1 page</span><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3" aria-hidden="true"><path d="M16 3v17m-7-7 7 7 7-7M5 21v6h22v-6"/></svg></a>
 </div></section>
 </main><footer>© Swapnil Nikhij<a href="#home">Back to top ↑</a></footer>
 <dialog id="nav"><button class="circle" aria-label="Close menu">×</button><nav><a href="#home">Home</a><a href="#about">About</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#background">Education</a><a href="#contact">Contact</a></nav></dialog>
