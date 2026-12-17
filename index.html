@@ -58,7 +58,36 @@ body:has(.paused),html:has(.paused){scroll-behavior:auto}
 .active-role:before{content:"";display:inline-block;width:.7em;height:.7em;border-radius:50%;background:currentColor;margin-right:.8em;vertical-align:.06em}
 #experience{padding-top:max(105px,8vw);padding-bottom:2vw}
 #experience h2{font-size:5.6vw}
-#background .history>div:last-child{grid-column:1/-1}
+#background small{letter-spacing:.12em;line-height:1.5;margin:0 0 1.6rem}
+.degree{margin:4vw 0;display:grid;grid-template-columns:1fr 32%;align-items:center;background:var(--p);color:#130b0e;border-radius:26px;padding:3.4vw}
+.degree h3{font-size:clamp(34px,4.2vw,90px);max-width:17ch;text-wrap:balance}
+.degree p{color:inherit;line-height:1.35;margin:16px 0 24px}
+.degree ul,.schools{list-style:none;margin:0;padding:0}
+.degree ul{display:flex;gap:7px;flex-wrap:wrap}
+.degree li{padding:7px 12px;border:1px solid #130b0e77;border-radius:40px;font:clamp(12px,1vw,18px) Arial}
+.book{width:100%;transform:rotate(-9deg)}
+.credentials{display:grid;grid-template-columns:1fr 1fr;gap:6vw}
+.credentials small{color:var(--p)}
+.schools li{position:relative;padding:0 0 2rem 26px}
+.schools li:first-child:before{content:"";position:absolute;left:5px;top:.85em;height:100%;width:1px;background:#ffb5c470}
+.schools li:after{content:"";position:absolute;left:0;top:.55em;width:11px;height:11px;background:var(--p);border-radius:50%}
+.schools h3,.credential{font:clamp(21px,2vw,42px)/1.15 m;letter-spacing:-.04em}
+.schools p,.credential span span{display:block;font:clamp(15px,1.2vw,21px)/1.5 Arial;letter-spacing:0;color:#ccc3c7;margin:7px 0 0}
+.credential{border-top:1px solid #ffffff40;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:18px 0}
+.credential:last-child{border-bottom:1px solid #ffffff40}
+.credential>span:last-child{color:var(--p);font:1.2em Arial;transition:transform .3s}
+.credential:is(:hover,:focus-visible){color:var(--p)}
+.credential:is(:hover,:focus-visible)>span:last-child{transform:translate(3px,-4px)}
+@media(max-width:760px){
+.degree,.credentials{grid-template-columns:1fr}
+.degree{position:relative;padding:24px 20px;margin:30px 0 40px;border-radius:18px}
+.degree h3{font-size:clamp(26px,7vw,42px)}
+.degree small{max-width:55%;min-height:62px}
+.book{position:absolute;right:6%;top:15px;width:30%;max-width:110px}
+.degree li{padding:6px 9px}
+.credentials{gap:15px}
+}
+
 @media(max-width:760px){#experience h2{font-size:8vw}}
 </style>
 <div id="intro" aria-hidden="true"><i style="--delay:4"></i><i style="--delay:3"></i><i style="--delay:2"></i><i style="--delay:1"></i><i style="--delay:0"></i><div id="hello">HELLO</div></div>
@@ -87,10 +116,24 @@ body:has(.paused),html:has(.paused){scroll-behavior:auto}
 <p>I’m part of the engineering team at Alpha Commerce Labs Private Limited, the company behind LaunchpadOS for direct-to-consumer brands.</p></div>
 <div class="reveal"><small>June–July 2025 · Summer internship</small><h3>NextGen Networking</h3><p>I designed LANs, configured routing and switching in Packet Tracer, and used Wireshark to troubleshoot network traffic. My training covered IPv4, IPv6, subnetting, DNS and DHCP.</p><a href="https://drive.google.com/file/d/1VLNmq6doXVlo94M6DA4Xmlej3yVOI11o/view" target="_blank" rel="noopener">View internship certificate ↗</a></div>
 </div></section>
-<section id="background"><h2 class="reveal">Education <em>&amp; credentials</em></h2>
-<div class="history"><div class="reveal"><small>Since August 2023 · Punjab, India</small><h3>Lovely Professional University</h3><p>B.Tech in Computer Science and Engineering</p><p>My coursework covers algorithms, databases, operating systems and networks. I test programming solutions and compare how much time and memory they use.</p></div>
-<div class="reveal"><small>Jharkhand, India</small><h3>School education</h3><p>DAV Public School<br>Intermediate · 2021–2022</p><p>Surendranath Centenary School<br>Matriculation · 2019–2020</p></div><div class="reveal"><small>October 2025 · Oracle Cloud Infrastructure</small><h3>Certifications</h3><a href="https://brm-certview.oracle.com/ords/certview/ecertificate?ssn=OC7209308&amp;trackId=OCI25AICFA&amp;key=fbc59615557d49e97e9c455ecdf33acefc33854b" target="_blank" rel="noopener">2025 Certified AI Foundations Associate ↗</a><a href="https://brm-certview.oracle.com/ords/certview/ecertificate?ssn=OC7209308&amp;trackId=OCI25DSOCP&amp;key=d26f7d436f3a3b3b77d1afc60016e797af359519" target="_blank" rel="noopener">2025 Certified Data Science Professional ↗</a></div>
-</div></section>
+<section id="background" aria-label="Education and credentials">
+<h2 class="reveal">Education <em>&amp; credentials</em></h2>
+<div class="degree reveal">
+<div><small>Aug 2023 – Present · Punjab, India</small>
+<h3>Lovely Professional University</h3>
+<p>B.Tech in Computer Science and Engineering</p>
+<ul><li>Algorithms</li><li>Databases</li><li>Operating systems</li><li>Networks</li></ul></div>
+<svg class="book" viewBox="-205 -150 410 280" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><defs><g id="leaves"><path d="M0 90 Q30.0 50.0 178.0 -25.0"/><path d="M0 90 Q31.6 43.2 173.7 -29.1"/><path d="M0 90 Q33.2 36.4 169.4 -33.2"/><path d="M0 90 Q34.8 29.6 165.0 -37.4"/><path d="M0 90 Q36.4 22.8 160.7 -41.5"/><path d="M0 90 Q38.0 16.0 156.4 -45.6"/><path d="M0 90 Q39.6 9.2 152.1 -49.7"/><path d="M0 90 Q41.2 2.4 147.8 -53.8"/><path d="M0 90 Q42.8 -4.4 143.4 -58.0"/><path d="M0 90 Q44.4 -11.2 139.1 -62.1"/><path d="M0 90 Q46.0 -18.0 134.8 -66.2"/><path d="M0 90 Q47.6 -24.8 130.5 -70.3"/><path d="M0 90 Q49.2 -31.6 126.2 -74.4"/><path d="M0 90 Q50.8 -38.4 121.8 -78.6"/><path d="M0 90 Q52.4 -45.2 117.5 -82.7"/><path d="M0 90 Q54.0 -52.0 113.2 -86.8"/><path d="M0 90 Q55.6 -58.8 108.9 -90.9"/><path d="M0 90 Q57.2 -65.6 104.6 -95.0"/><path d="M0 90 Q58.8 -72.4 100.2 -99.2"/><path d="M0 90 Q60.4 -79.2 95.9 -103.3"/><path d="M0 90 Q62.0 -86.0 91.6 -107.4"/><path d="M0 90 Q63.6 -92.8 87.3 -111.5"/><path d="M0 90 Q65.2 -99.6 83.0 -115.6"/><path d="M0 90 Q66.8 -106.4 78.6 -119.8"/><path d="M0 90 Q68.4 -113.2 74.3 -123.9"/><path d="M0 90 Q70.0 -120.0 70.0 -128.0"/><path stroke-width="5" d="M0 98Q60 56 186 -15"/></g></defs><use href="#leaves"/><use href="#leaves" transform="scale(-1 1)"/><path fill="currentColor" d="M-123 -127q0 27 26 27-26 0-26 27 0-27-26-27 26 0 26-27M142 -98q0 16 16 16-16 0-16 16 0-16-16-16 16 0 16-16"/></svg></div>
+<div class="credentials">
+<div class="reveal"><small>School education · Jharkhand, India</small>
+<ol class="schools">
+<li><h3>DAV Public School</h3><p>Intermediate · 2021–2022</p></li>
+<li><h3>Surendranath Centenary School</h3><p>Matriculation · 2019–2020</p></li>
+</ol></div>
+<div class="reveal"><small>Oracle Cloud Infrastructure · Oct 2025</small>
+<a class="credential" href="https://brm-certview.oracle.com/ords/certview/ecertificate?ssn=OC7209308&amp;trackId=OCI25AICFA&amp;key=fbc59615557d49e97e9c455ecdf33acefc33854b" target="_blank" rel="noopener"><span>AI Foundations<span>2025 Certified Associate</span></span><span aria-hidden="true">↗</span></a>
+<a class="credential" href="https://brm-certview.oracle.com/ords/certview/ecertificate?ssn=OC7209308&amp;trackId=OCI25DSOCP&amp;key=d26f7d436f3a3b3b77d1afc60016e797af359519" target="_blank" rel="noopener"><span>Data Science<span>2025 Certified Professional</span></span><span aria-hidden="true">↗</span></a>
+</div></div></section>
 <section id="contact" aria-label="Contact">
 <h2>Good things start<br>with a hello.</h2>
 <div class="directory">
